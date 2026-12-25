@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "TabAnchor",
+  "version": "1.0.0",
+  "description": "Keeps Chrome windows open when closing the last tab using a stateless dynamic guard tab.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

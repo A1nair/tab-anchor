@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Extension build artifacts
+*.zip
+*.crx
+*.pem
+
+# Editors
+.vscode/
+.idea/
+*.swp
